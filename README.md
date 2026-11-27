@@ -1,5 +1,7 @@
 # Vidlamp Prompts
 
+> Part of **[Vidlamp](https://github.com/Stefanobeck/vidlamp)**, the free app that turns ComfyUI into a simple studio for images, videos, music and voices. These nodes work in any ComfyUI, with or without Vidlamp.
+
 Test a whole series of prompts in one run, on one model or side by side on many.
 
 | Node | What it does |
@@ -51,6 +53,20 @@ and big photos get soft edges. **Vidlamp Zoom Crop** takes the boxes of a first 
 WeVisOne-VL Detect), crops their area at full resolution plus a margin; run the model again on the crop, then
 **Vidlamp Zoom Paste** puts the mask back on a canvas as big as the original picture. Works well with BiRefNet
 (core RemoveBackground) on the same crop for sharp hair and fur.
+
+## About Vidlamp
+
+[Vidlamp](https://github.com/Stefanobeck/vidlamp) is a free Windows app that sits on top of ComfyUI and turns it into
+a simple studio. Each job is a tool with a clear name ("Animate an image", "Edit an image with an instruction",
+"Upscale and restore") and a short form: you give a photo, write a few words, press **Create**. Vidlamp builds the
+workflow, runs it in your own ComfyUI and puts the result in a gallery. Images, videos, music and voices; everything
+runs on your PC, and your files stay there.
+
+Vidlamp uses these nodes in its prompt comparison tools: one idea, many prompts, every model side by side. We publish the nodes on their own so that anyone can use them in their workflows.
+
+[Download Vidlamp](https://github.com/Stefanobeck/vidlamp/releases) ·
+[Tutorials on YouTube](https://www.youtube.com/@tutorial3d) ·
+[Support the project on Patreon](https://www.patreon.com/c/stefanobeck)
 
 ## Dependencies
 
